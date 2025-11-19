@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumen sobre XML y su Uso</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        header {
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        h1 {
+            color: #007bff;
+            font-size: 2.2em;
+            margin: 0;
+        }
+        h2 {
+            color: #555;
+            border-left: 5px solid #007bff;
+            padding-left: 10px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .meta-info {
+            font-size: 0.9em;
+            color: #777;
+            margin-top: 10px;
+        }
+        .meta-info span {
+            display: inline-block;
+            margin-right: 15px;
+        }
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 0;
+        }
+        /* Estilos para el bloque de código XML */
+        pre {
+            background: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.95em;
+        }
+        code {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Resumen sobre XML y su uso</h1>
+        <div class="meta-info">
+            <span>Nombre: **Jeyson Santos**</span>
+            <span>Matrícula: **100328659**</span>
+        </div>
+    </header>
+
+    <section>
+        <h2>Introducción</h2>
+        <p>
+            **XML (Extensible Markup Language)** es un lenguaje de marcado desarrollado por el World Wide Web Consortium (W3C) con el propósito de facilitar el almacenamiento y el intercambio de información de manera estructurada. Su diseño permite que tanto los seres humanos como las máquinas puedan leerlo y comprenderlo fácilmente.
+        </p>
+        <p>
+            A diferencia de otros lenguajes de marcado como HTML, XML no tiene etiquetas predefinidas; en su lugar, permite que el usuario defina sus propias etiquetas, adaptándose a las necesidades de cada aplicación o entorno. El objetivo principal de XML es **transportar datos, no mostrarlos**, lo que lo convierte en una herramienta clave en el intercambio de información entre diferentes plataformas y tecnologías.
+        </p>
+        <p>
+            Su sintaxis sencilla y jerárquica utiliza etiquetas de apertura y cierre para describir el contenido de los datos, organizándolos en una estructura de árbol. Gracias a esta organización, los archivos XML pueden ser validados mediante esquemas (DTD o XSD) que aseguran la coherencia de los datos.
+        </p>
+    </section>
+
+    <section>
+        <h2>Características principales de XML</h2>
+        <ul>
+            <li>**Estructura jerárquica:** Los datos se organizan en una forma de árbol, lo que permite representar relaciones entre los elementos.</li>
+            <li>**Autodescriptivo:** Cada etiqueta describe el contenido que encierra, facilitando la interpretación de los datos.</li>
+            <li>**Independiente de la plataforma:** Puede ser usado en cualquier sistema operativo o lenguaje de programación.</li>
+            <li>**Legible por humanos y máquinas:** Su sintaxis es simple y clara.</li>
+            <li>**Extensible:** Permite crear etiquetas personalizadas según las necesidades del usuario.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Usos comunes del XML</h2>
+        <ol>
+            <li>**Intercambio de datos entre sistemas:** XML es ampliamente utilizado para la transferencia de información entre aplicaciones que pueden estar escritas en diferentes lenguajes o ejecutarse en distintas plataformas.</li>
+            <li>**Configuración de aplicaciones:** Muchos programas, especialmente los desarrollados en Java o .NET, usan archivos XML para almacenar configuraciones y parámetros.</li>
+            <li>**Servicios web:** XML sirve como formato base para protocolos de comunicación como SOAP, que permite la interacción entre servicios web distribuidos.</li>
+            <li>**Almacenamiento estructurado:** Permite guardar datos complejos en una forma ordenada y comprensible.</li>
+            <li>**Transformación de datos:** Con la ayuda de XSLT, los archivos XML pueden convertirse fácilmente en otros formatos como HTML, JSON o texto plano.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Ejemplo de XML</h2>
+        <p>Este ejemplo demuestra cómo XML permite representar información estructurada sobre un estudiante y sus materias dentro de una jerarquía organizada.</p>
+        <pre><code>
+&lt;universidad&gt;
+    &lt;facultad nombre="Ingeniería y Tecnología"&gt;
+        &lt;estudiante&gt;
+            &lt;nombre&gt;Jeyson Santos&lt;/nombre&gt;
+            &lt;matricula&gt;100328659&lt;/matricula&gt;
+            &lt;carrera&gt;Ingeniería en Sistemas&lt;/carrera&gt;
+            &lt;semestre&gt;6&lt;/semestre&gt;
+            &lt;materias&gt;
+                &lt;materia codigo="IS-302"&gt;Programación Web&lt;/materia&gt;
+                &lt;materia codigo="BD-204"&gt;Bases de Datos&lt;/materia&gt;
+                &lt;materia codigo="RN-210"&gt;Redes de Computadoras&lt;/materia&gt;
+                &lt;materia codigo="SO-201"&gt;Sistemas Operativos&lt;/materia&gt;
+            &lt;/materias&gt;
+        &lt;/estudiante&gt;
+    &lt;/facultad&gt;
+&lt;/universidad&gt;
+        </code></pre>
+        <p>Cada elemento está claramente definido mediante etiquetas, lo que facilita la comprensión del contenido y su posterior procesamiento por diferentes aplicaciones.</p>
+    </section>
+
+    <section>
+        <h2>Conclusión</h2>
+        <p>
+            XML se ha convertido en un estándar fundamental para el intercambio y almacenamiento de datos en el mundo digital. Su flexibilidad, simplicidad y compatibilidad con diversas tecnologías lo hacen ideal para entornos empresariales, académicos y de desarrollo web. Aunque hoy existen formatos más livianos como JSON, XML sigue siendo ampliamente utilizado en sistemas complejos, configuraciones, documentación técnica y servicios web debido a su robustez y su capacidad para representar información jerárquica con precisión.
+        </p>
+    </section>
+</div>
+
+</body>
+</html>
